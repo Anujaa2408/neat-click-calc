@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 240 20% 98%;
+    --foreground: 240 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 10% 15%;
+
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 5% 96%;
+    --secondary-foreground: 240 10% 15%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 200 98% 39%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 262 83% 58%;
+
+    --radius: 1rem;
+    
+    --calculator-bg: 0 0% 100%;
+    --calculator-display: 240 5% 96%;
+    --calculator-number: 240 5% 96%;
+    --calculator-number-foreground: 240 10% 15%;
+    --calculator-operation: 262 83% 58%;
+    --calculator-operation-foreground: 0 0% 100%;
+    --calculator-equals: 200 98% 39%;
+    --calculator-equals-foreground: 0 0% 100%;
+    --calculator-clear: 0 84% 60%;
+    --calculator-clear-foreground: 0 0% 100%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(200 98% 39%) 100%);
+    --gradient-background: linear-gradient(135deg, hsl(240 20% 98%) 0%, hsl(220 40% 95%) 100%);
+    
+    --shadow-calculator: 0 20px 60px -15px hsl(262 83% 58% / 0.3);
+    --shadow-button: 0 2px 8px hsl(240 10% 15% / 0.1);
+    
+    --transition-smooth: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 10% 10%;
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 13%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 13%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 262 83% 58%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 200 98% 39%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 4% 16%;
+    --input: 240 4% 16%;
+    --ring: 262 83% 58%;
+    
+    --calculator-bg: 240 10% 13%;
+    --calculator-display: 240 10% 10%;
+    --calculator-number: 240 6% 20%;
+    --calculator-number-foreground: 0 0% 98%;
+    --calculator-operation: 262 83% 58%;
+    --calculator-operation-foreground: 0 0% 100%;
+    --calculator-equals: 200 98% 39%;
+    --calculator-equals-foreground: 0 0% 100%;
+    --calculator-clear: 0 72% 51%;
+    --calculator-clear-foreground: 0 0% 100%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(262 83% 58%) 0%, hsl(200 98% 39%) 100%);
+    --gradient-background: linear-gradient(135deg, hsl(240 10% 10%) 0%, hsl(260 20% 15%) 100%);
+    
+    --shadow-calculator: 0 20px 60px -15px hsl(262 83% 58% / 0.5);
+    --shadow-button: 0 2px 8px hsl(0 0% 0% / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
